@@ -61,3 +61,12 @@ def package_list(request):
             "property": staff_profile.property,
         },
     )
+    
+@login_required
+def staff_intake(request):
+    return render(request, "packages/staff_intake.html")
+
+
+@login_required
+def mark_pickup(request):
+    return render(request, "packages/staff_mark_pickup.html")
