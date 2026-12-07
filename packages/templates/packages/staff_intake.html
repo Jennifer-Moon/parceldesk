@@ -1,1 +1,17 @@
+{% extends "base.html" %}
 
+{% block title %}Package Intake{% endblock %}
+
+{% block content %}
+<h1>Package Intake</h1>
+
+<p>Enter package details below.</p>
+
+<input type="text" placeholder="Tracking Number">
+
+<br><br>
+
+<a href="{% url 'staff_dashboard' %}">
+    Back to Dashboard
+</a>
+{% endblock %}
