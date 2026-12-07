@@ -1,1 +1,23 @@
+{% extends "base.html" %}
 
+{% block title %}Mark Package Picked Up{% endblock %}
+
+{% block content %}
+<h1>Mark Package as Picked Up</h1>
+
+<p>Enter a tracking number.</p>
+
+<input type="text" placeholder="Tracking Number">
+
+<br><br>
+
+<button>
+    Mark Package Picked Up
+</button>
+
+<br><br>
+
+<a href="{% url 'staff_dashboard' %}">
+    Back to Dashboard
+</a>
+{% endblock %}
